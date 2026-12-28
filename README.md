@@ -1,4 +1,9 @@
-# experiments
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/header-dark.svg">
+    <img src=".github/assets/header-light.svg" alt="experiments" width="100%">
+  </picture>
+</h1>
 
 日々の雑多な実験や、プロジェクトの種になるコードを置くリポジトリです。
 
