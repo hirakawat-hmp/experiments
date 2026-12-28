@@ -1,0 +1,33 @@
+name: 作業
+description: 別の AI に渡す作業、日をまたぐ作業、後でやること
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公開リポジトリなので、Issue は誰でも読めます。非公開の情報、個人情報、シークレットは書かないでください。
+        作成したら、`exp:<ディレクトリ名>` ラベルを1つ付けてください（リポジトリ全体に関わるものには不要です）。
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 目的
+      description: 何のために、何をするか。これまでの経緯を知らなくても分かるように書きます。
+    validations:
+      required: true
+  - type: input
+    id: directory
+    attributes:
+      label: 対象ディレクトリ
+      description: 変更してよいディレクトリ。リポジトリ全体に関わる場合は「ルート」と書きます。
+      placeholder: image-search
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 何を確認できたら終わりか。確認に使うコマンドがあれば、それも書きます。
+      placeholder: |
+        - [ ] `./test.sh` が通る
+        - [ ] README の「動かし方」を更新した
+    validations:
+      required: true
